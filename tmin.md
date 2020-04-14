@@ -25,5 +25,6 @@ The full expression is calculated as following:
 ```
 
 The comparison between full expression of **t<sub>min</sub>** and its approximation is shown below for two **Q<sup>2</sup>** bins as a function of **x<sub>B</sub>**:
+
 ![](https://github.com/drewkenjo/hepgen/blob/wiki/images/tmin-0.png)
 ![](https://github.com/drewkenjo/hepgen/blob/wiki/images/tmin-1.png)
