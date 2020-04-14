@@ -14,8 +14,8 @@ The full expression is calculated as following:
 
     if e1cm<=0 or e3cm<=0:
       continue
-    p1cm=e1cm**2-m12
-    p3cm=e3cm**2-m32
+    p1cm=pow(e1cm,2)-m12
+    p3cm=pow(e3cm,2)-m32
     if p1cm<=0 or p3cm<=0:
       continue
     p1cm=math.sqrt(p1cm)
