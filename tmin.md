@@ -28,3 +28,15 @@ The comparison between full expression of **t<sub>min</sub>** and its approximat
 
 ![](https://github.com/drewkenjo/hepgen/blob/wiki/images/tmin-0.png)
 ![](https://github.com/drewkenjo/hepgen/blob/wiki/images/tmin-1.png)
+
+
+***
+
+### Kinematic points that don't have valid t<sub>min</sub>
+```
+clas6.eta 3.77 0.513 nan
+clas6.eta 3.77 0.514 nan
+clas6.eta 3.77 0.513 nan
+clas6.pi0 3.76 0.513 nan
+clas6.pi0 3.76 0.514 nan
+```
