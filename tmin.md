@@ -12,8 +12,6 @@ The full expression is calculated as following:
     e1cm = (W2 + m12 - m22) / (2*math.sqrt(W2))
     e3cm = (W2 + m32 - m42) / (2*math.sqrt(W2))
 
-    if e1cm<=0 or e3cm<=0:
-      continue
     p1cm = pow(e1cm,2)-m12
     p3cm = pow(e3cm,2)-m32
     if p1cm<=0 or p3cm<=0:
